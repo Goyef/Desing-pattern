@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "B3orAQ7vOVA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp1-creation-depart\\depart\\src\\AutoNova.Creation\\AutoNova.Creation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Antoine\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "C:\\Users\\Antoine\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
