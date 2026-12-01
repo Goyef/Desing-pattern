@@ -29,8 +29,8 @@ public class CreditClassique(decimal tauxAnnuel, int dureeMois) : IFinancement
 // Partie A.3 : location avec option d'achat (voir l'énoncé pour les règles de calcul)
 public class LocationAvecOptionAchat : IFinancement
 {
-    public string Nom => throw new NotImplementedException();
+    public string Nom => "Loa 36 mois";
     public int DureeMois => throw new NotImplementedException();
-    public decimal Mensualite(decimal montantTtc) => throw new NotImplementedException();
-    public decimal CoutTotal(decimal montantTtc) => throw new NotImplementedException();
+    public decimal Mensualite(decimal montantTtc) => Math.Round(Mensualite(montantTtc * 0.02m), 2 );
+    public decimal CoutTotal(decimal montantTtc) => Math.Round(Mensualite((montantTtc * 36) + montantTtc * 0.4m), 2) ;
 }
