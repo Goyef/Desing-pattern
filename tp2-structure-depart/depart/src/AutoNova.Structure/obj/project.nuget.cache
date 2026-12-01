@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "NplLa3v5kxw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp2-structure-depart\\depart\\src\\AutoNova.Structure\\AutoNova.Structure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Antoine\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "C:\\Users\\Antoine\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
