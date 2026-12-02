@@ -12,15 +12,14 @@ public interface IElementVendable
 }
 
 // Partie C.1 : la feuille
-#pragma warning disable CS9113 // retirer cette ligne quand le paramètre est utilisé
 public class VehiculeVendu(IVehicule vehicule) : IElementVendable
-#pragma warning restore CS9113
 {
-    public string Nom => throw new NotImplementedException();
-    public decimal PrixHt => throw new NotImplementedException();
-    public int NombreVehicules => throw new NotImplementedException();
-    public IEnumerable<string> Lignes(int niveau = 0) => throw new NotImplementedException();
-}
+    public string Nom => vehicule.Description;
+    public decimal PrixHt => vehicule.PrixHt;
+    public int NombreVehicules => 1;
+    public IEnumerable<string> Lignes(int niveau = 0) =>
+        throw new NotImplementedException();
+        //pas compris
 
 // Partie C.2 : le composite
 public class Lot(string nom) : IElementVendable
@@ -31,7 +30,9 @@ public class Lot(string nom) : IElementVendable
 
     public IReadOnlyList<IElementVendable> Elements => _elements;
 
-    public Lot Ajouter(IElementVendable element) => throw new NotImplementedException();
+    public Lot Ajouter(IElementVendable element) {
+       return new Lot() 
+    }
 
     public Lot Ajouter(IVehicule vehicule) => Ajouter(new VehiculeVendu(vehicule));
 
