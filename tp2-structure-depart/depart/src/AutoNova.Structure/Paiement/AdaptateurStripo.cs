@@ -3,9 +3,23 @@ using Stripo.Api;
 namespace AutoNova.Structure.Paiement;
 
 // Partie A.2
-#pragma warning disable CS9113 // retirer cette ligne quand le paramètre est utilisé
-public class AdaptateurStripo(StripoGateway stripo) : IServicePaiement
-#pragma warning restore CS9113
-{
-    public ResultatPaiement Payer(string moyen, decimal montantEuros) => throw new NotImplementedException();
+
+public class AdaptateurStripo(StripoGateway stripo) : IServicePaiement {
+
+    public ResultatPaiement Payer(string moyen, decimal montantEuros) {
+    var requete = new ChargeRequest(
+        (double)montantEuros,
+        moyen,
+        "Paiement AutoNova");
+
+    var reponse = stripo.CreateCharge(requete);
+
+    if (reponse.Status == "succeeded")
+        return new ResultatPaiement(StatutPaiement.Accepte, "Paiement accepté");
+
+    return new ResultatPaiement(
+        StatutPaiement.Refuse,
+        $"Paiement refusé ({reponse.FailureCode})");
+}
+
 }
