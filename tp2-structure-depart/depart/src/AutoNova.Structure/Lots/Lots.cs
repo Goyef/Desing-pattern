@@ -31,14 +31,16 @@ public class Lot(string nom) : IElementVendable
     public IReadOnlyList<IElementVendable> Elements => _elements;
 
     public Lot Ajouter(IElementVendable element) {
-       return new Lot() 
+         _elements.Add(element);
+        return this;
+
     }
 
     public Lot Ajouter(IVehicule vehicule) => Ajouter(new VehiculeVendu(vehicule));
 
-    public decimal PrixHt => throw new NotImplementedException();
+    public decimal PrixHt => _elements.Sum(e => e.PrixHt);
 
-    public int NombreVehicules => throw new NotImplementedException();
+    public int NombreVehicules => _elements.Sum(e => e.NombreVehicules);
 
     // Partie C.3
     public IEnumerable<string> Lignes(int niveau = 0) => throw new NotImplementedException();
