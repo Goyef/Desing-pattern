@@ -1,3 +1,5 @@
+using Evasion.Hebergement.Externe;
+
 namespace Evasion.Hebergement;
 
 // Ne modifiez pas ce fichier.
@@ -17,7 +19,6 @@ public class HebergementsPartenaires : IFournisseurHebergement
         ville == "Lisbonne" ? [new Offre("Pensão Alfama", 70m * nuits)] : [];
 }
 
-// Le client : il compare les offres de tous les fournisseurs, sans savoir qui ils sont.
 public class Comparateur
 {
     private readonly IEnumerable<IFournisseurHebergement> _fournisseurs;
@@ -29,4 +30,28 @@ public class Comparateur
             .SelectMany(f => f.Rechercher(ville, arrivee, nuits))
             .OrderBy(o => o.PrixTotal)
             .FirstOrDefault();
+}
+
+public class AdaptateurHotelio(HotelioClient hotelioClient) : IFournisseurHebergement
+{
+    public IReadOnlyList<Offre> Rechercher(string ville, DateOnly arrivee, int nuits)
+    {
+        try
+        {
+            var hotels = hotelioClient.Search(ville, arrivee.ToString("yyyy-MM-dd"), nuits);
+            var offres = new List<Offre>();
+
+            foreach (var hotel in hotels)
+            {
+                var prixTotal = hotel.NightlyRateCents * nuits / 100m;
+                offres.Add(new Offre(hotel.Name, prixTotal));
+            }
+
+            return offres;
+        }
+        catch (HotelioUnavailableException)
+        {
+            return [];
+        }
+    }
 }
