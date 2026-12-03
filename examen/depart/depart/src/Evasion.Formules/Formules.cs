@@ -24,9 +24,21 @@ public abstract class Option (IFormule formule) : IFormule
 public class Assurance(IFormule formule) : Option(formule)
 {
     public override string Description => $"{Formule.Description} + assurance";
-    public override decimal Prix() => formule.Prix * 1.04m;
+    public override decimal Prix() => Formule.Prix() * 1.04m;
+}
 
+public class Transfert(IFormule formule) : Option(formule)
+{
+    
+    public override string Description => $"{Formule.Description} + transfert aéroport";
+    public override decimal Prix() => Formule.Prix() + Voyageurs * 40m ;
+}
 
+public class DemiPension(IFormule formule) : Option(formule)
+{
+    
+    public override string Description => $"{Formule.Description} + demi-pension";
+    public override decimal Prix() => Formule.Prix() + ((Formule.Voyageurs + Formule.Nuits)* 22m)  ;
 }
 
 // Le séjour de base, sans option.
