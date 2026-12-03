@@ -10,6 +10,25 @@ public interface IFormule
     decimal Prix();
 }
 
+public abstract class Option (IFormule formule) : IFormule
+{
+    private readonly decimal _prixParNuit;
+    protected IFormule Formule {get;} = formule;
+    public virtual string Description => Formule.Description;
+    public virtual int Nuits => Formule.Nuits;
+    public virtual int Voyageurs => Formule.Voyageurs;
+
+    public virtual decimal Prix() => Formule.Prix();
+}
+
+public class Assurance(IFormule formule) : Option(formule)
+{
+    public override string Description => $"{Formule.Description} + assurance";
+    public override decimal Prix() => formule.Prix * 1.04m;
+
+
+}
+
 // Le séjour de base, sans option.
 public class SejourSimple : IFormule
 {
@@ -29,3 +48,4 @@ public class SejourSimple : IFormule
     public int Voyageurs { get; }
     public virtual decimal Prix() => _prixParNuit * Nuits;
 }
+
