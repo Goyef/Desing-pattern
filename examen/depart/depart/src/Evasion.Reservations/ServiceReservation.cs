@@ -21,13 +21,7 @@ protected abstract class ServiceReservation(string type)
         if (voyageurs < 1)
             throw new ArgumentOutOfRangeException(nameof(voyageurs), "Il faut au moins un voyageur.");
 
-        IReservation reservation = _type switch
-        {
-            "vol" => new ReservationVol(destination, voyageurs),
-            "hotel" => new ReservationHotel(destination, voyageurs),
-            "train" => new ReservationTrain(destination, voyageurs),
-            _ => throw new NotSupportedException($"Type de réservation inconnu : {_type}"),
-        };
+      
         return $"{reservation.Description} · {reservation.Prix} € · frais de dossier {reservation.FraisDossier} €";
     }
 }
