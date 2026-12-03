@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj": {}
+    "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj": {
+    "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj",
+        "projectUniqueName": "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj",
         "projectName": "AutoNova.Comportement",
-        "projectPath": "c:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj",
+        "projectPath": "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\AutoNova.Comportement.csproj",
         "packagesPath": "C:\\Users\\Antoine\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\obj\\",
+        "outputPath": "C:\\Users\\Antoine\\Documents\\Desing pattern\\tp3-comportement-depart\\depart\\src\\AutoNova.Comportement\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Antoine\\AppData\\Roaming\\NuGet\\NuGet.Config",

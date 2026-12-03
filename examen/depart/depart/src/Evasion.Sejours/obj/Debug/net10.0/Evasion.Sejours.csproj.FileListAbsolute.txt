@@ -1,0 +1,11 @@
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.deps.json
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.dll
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/bin/Debug/net10.0/Evasion.Sejours.pdb
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.AssemblyInfoInputs.cache
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.AssemblyInfo.cs
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.csproj.CoreCompileInputs.cache
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.dll
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/refint/Evasion.Sejours.dll
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.pdb
+/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/ref/Evasion.Sejours.dll
